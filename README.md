@@ -1,5 +1,9 @@
 # SPGN specification
 
+> **This repository has moved.** The SPGN specification now lives in [`spec/`](https://github.com/jacobmetrick/cairn/tree/main/spec) of the Cairn
+> repository, [jacobmetrick/cairn](https://github.com/jacobmetrick/cairn), with its full history (moved 2026-12-08). This
+> repository is archived and read-only: open issues and pull requests in jacobmetrick/cairn.
+
 A specification of the `.spgn` replay tape format for Slay the Spire 2: the format Spirebird's recorder writes, and
 the extensions Cairn Recorder adds, written down so that producers can agree on one standard.
 
